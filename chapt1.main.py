@@ -72,6 +72,7 @@ def get_weather(city: str) -> str:
         return f"错误:解析天气数据失败，可能是城市名称无效 - {e}"
 
 # 将所有工具函数放入一个字典，方便后续调用
+# Helper registry for demo tool dispatch.
 available_tools = {
     "get_weather": get_weather,
     "get_attraction": get_attraction,
